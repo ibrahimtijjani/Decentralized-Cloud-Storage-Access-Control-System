@@ -5,9 +5,9 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.storage-access-control]
+path = "contracts/storage-access-control.clar"
+epoch = "latest"
 
 [repl.analysis]
 passes = ["check_checker"]
